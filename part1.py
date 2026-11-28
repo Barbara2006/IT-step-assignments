@@ -10,3 +10,7 @@ prepare("Soup", 3)
 prepare("Salad", 1)
 prepare("Pasta", 4)  
 print("Total: ", round(time.time()-start), "seconds")  
+
+
+# კითხვა 1:8 წამი. time.sleep() ბლოკავს პროგრამას, ამიტომ თითოეული კერძი
+# მხოლოდ წინა კერძის დასრულების შემდეგ მზადდება. დრო ჯამდება 8 წამზე
